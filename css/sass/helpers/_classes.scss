@@ -1,0 +1,108 @@
+@use '../helpers/variables' as *;
+
+
+.p-relative {
+  position: relative;
+}
+.p-absolute {
+  position: absolute;
+}
+
+// dispaly
+.d-none {
+  display: none !important;
+}
+.d-block {
+  display: block !important;
+}
+
+
+
+// padding & margin 
+.p-2 {
+  padding: 1.5rem
+}
+.p-3 {
+  padding: 2rem
+}
+.pt-3 {
+  padding-top: 2rem;
+}
+.pb-3 {
+  padding-bottom: 2rem
+}
+
+// Width
+.w-100 {
+  max-width: 100%
+}
+
+
+
+
+// text Align
+
+.text-center {
+  text-align: center;
+}
+.text-center-xm {
+  @media #{$maxMobile} {
+    text-align: center;
+  }
+}
+.xs-d-none {
+  @media #{$maxSmall} {
+    display: none;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

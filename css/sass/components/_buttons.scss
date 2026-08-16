@@ -1,0 +1,18 @@
+@use '../helpers/variables' as *;
+
+
+.main-btn {
+  background-color: rgba($yellow, .8);
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  text-align: center;
+  min-width: 120px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: $mainTransition;
+  cursor: pointer;
+  &:hover {
+    background-color: $yellow;
+  }
+}

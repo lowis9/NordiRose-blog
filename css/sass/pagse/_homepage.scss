@@ -1,0 +1,237 @@
+@use '../helpers/variables' as *;
+
+/* Start Landing */
+.landing-text {
+  h2 {
+    font-size: 55px;
+    font-weight: bold;
+    margin-top: 3rem;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    @media #{$maxSmall} {
+      font-size: 2.3rem;
+    }
+  }
+  p {
+    font-size: 20px;
+    margin-bottom: 3rem;
+    margin-top: 2rem;
+  }
+  .landing-img {
+    img {
+      width: 100%;
+    }
+    &.home {
+      margin-top: 5rem
+    }
+  }
+}
+/* End Landing */
+/* Start Latest Post */
+.latest-post {
+  padding-top: 5rem ;
+  .author-info {
+    padding: 2rem;
+    width: 60%;
+    margin: 0 auto;
+    flex: 1;
+    border-top: 3px solid black;
+    @media #{$maxSmall} {
+      width: 100%
+    }
+    .info {
+      gap: 2rem;
+      flex: 1;
+    }
+    .author-img {
+      img {
+        width: 100%;
+        border-radius: 50%;
+      }
+    }
+    .author-text {
+      h3 {
+        font-size: 18px;
+        font-weight: bold;
+        margin: 0;
+      }
+      p {
+        color: #888;
+        margin-top: 5px;
+        font-size: 15px;
+      }
+    }
+    .social-media {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 1rem;
+      svg {
+        font-size: 1.5rem;
+        padding: 0.7rem;
+        border: 1px solid #ccc;
+        cursor: pointer;
+        transition: $mainTransition;
+        &.facebook:hover {
+          background-color: #1877f2;
+          color: #fff;
+        }
+        &.twitter:hover {
+          background-color: #1da1f2;
+          color: #fff;
+        }
+      }
+    }
+  }
+  .post-text {
+    padding: 2rem;
+    width: 60%;
+    margin: 0 auto;
+    @media #{$maxSmall} {
+      width: 100%
+    }
+    p {
+      font-size: 22px;
+      line-height: 1.5;
+      color: #333;
+      margin-bottom: 2rem;
+    }
+    h2 {
+      margin-bottom: 2rem;
+    }
+    .img-caption {
+      font-size: 16px;
+      text-align: center;
+      width: 70%;
+      margin: 1rem auto 3rem;
+    }
+    ul {
+      list-style: circle;
+      padding: 2rem 0;
+      li {
+        margin: 24px;
+        font-size: 18px;
+      }
+    }
+    .name {
+      color: $yellow;
+    }
+    .share {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 2rem;
+      border: 2px solid #ccc;
+      @media #{$maxSmall} {
+        flex-direction: column;
+        border: unset;
+      }
+      a {
+        padding: 0.5rem 1rem;
+        font-size: 18px;
+        text-align: center;
+        font-weight: bold;
+        flex:1;
+        color: black;
+        transition: $mainTransition;
+        @media #{$maxSmall} {
+          font-size: 13px;
+          border-left: 1px solid #ccc;
+          width: 180px;
+          margin-bottom: 10px;
+        }
+        &:hover.twitter {
+          background-color: #1877f2;
+          color: #fff;
+        }
+        &:hover.facebook {
+          background-color: #1da1f2;
+          color: #fff;
+        }
+        &:last-child {
+          border-left: 1px solid #ccc;
+        }
+        svg {
+          margin-right: 1rem;
+          
+        }
+      }
+    }
+    .tag {
+      list-style: none;
+      padding: 0;
+      font-weight: bold;
+      li {
+        display: inline-block;
+        padding: 2px 0;
+        margin: 1rem 2px;
+        width: fit-content;
+        a {
+          color: black;
+          font-weight: bold;
+          text-decoration: underline;
+          &:hover {
+            transition: $mainTransition;
+            color: $yellow;
+          }
+        }
+      }
+    }
+  }
+}
+/* End Latest Post */
+/* Start Read Next */
+.read-next {
+  h2 {
+    font-size: 2rem;
+    font-weight: bold
+  }
+  p {
+    font-size: 1.1rem;
+    font-weight: bold;
+    padding: 1rem;
+    line-height: 1.2;
+  }
+}
+/* End Read Next */
+/* Start Newsletter */
+.newsletter {
+  .holder {
+    margin: 4rem auto;
+    padding: 3rem;
+    border: 1px solid #000;
+    border-top: 0.8rem solid #000;
+    h2 {
+      font-size: 2.2rem;
+      font-weight: bold;
+      margin-bottom: 1.5rem;
+    }
+    p {
+      font-size: 1.2rem;
+      line-height: 1.4;
+      font-weight: bold;
+    }
+    form {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    form input {
+      border: 2px solid #000;
+      outline: none;
+    }
+    form input[type="email"] {
+      font-size: 1.1rem;
+      color: #000;
+      padding: 5px;
+    }
+    form input[type="submit"] {
+      font-size: 1.1rem;
+      padding: 5px 1rem;
+      background-color: #000;
+      color: #fff;
+    }
+  }
+}
+/* End Newsletter */

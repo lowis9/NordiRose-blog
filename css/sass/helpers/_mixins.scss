@@ -1,0 +1,28 @@
+
+@mixin minMedium {
+  @media (min-width: 992px) {
+    @content;
+  }
+}
+
+/// Mixin To Create Overlay
+/// @param {$color}
+/// @param {$opacity}
+/// 
+@mixin overlay($color, $opacity) {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba($color, $opacity);
+}
+
+@mixin keyF($anim-name) {
+  @-webkit-keyframes #{$anim-name} {
+    @content;
+  }
+  @keyframes #{$anim-name} {
+    @content;
+  }
+}
